@@ -34,6 +34,8 @@ Contributions to [DefiLlama/peggedassets-server](https://github.com/DefiLlama/pe
 
 - [#948](https://github.com/DefiLlama/peggedassets-server/pull/948): Added Monerium GBP emoney (GBPE) to the stablecoin dashboard across six chains. Merged 20 Oct 2026.
 - [#949](https://github.com/DefiLlama/peggedassets-server/pull/949): Corrected the GBPE mint/redeem description using Monerium's official help centre. Merged 22 Oct 2026.
+- [#957](https://github.com/DefiLlama/peggedassets-server/pull/957): Corrected the tGBP description by removing an outdated claim that it was the only GBP stablecoin issued by an FCA-registered firm, using the FCA Register. Merged 29 Oct 2026.
+- [#967](https://github.com/DefiLlama/peggedassets-server/pull/967): Corrected the EURe description to name Monerium's supervisor as the Financial Supervisory Authority of the Central Bank of Iceland, using Monerium's MiCA white paper. Merged 6 Nov 2026.
 
 Record and evidence: [open-source-contributions/defillama](open-source-contributions/defillama/)
 
@@ -41,6 +43,7 @@ Record and evidence: [open-source-contributions/defillama](open-source-contribut
 Contributions to [duneanalytics/spellbook](https://github.com/duneanalytics/spellbook), the open-source data layer behind Dune's curated tables.
 
 - [#10090](https://github.com/duneanalytics/spellbook/pull/10090): Adds Monerium EURe v2 contracts to Dune's price tables across six chains, after verifying the addresses against Monerium's documentation. Open, all checks passed.
+- [#10124](https://github.com/duneanalytics/spellbook/pull/10124): Adds Tokenised GBP (tGBP) to Dune's price tables across seven chains, using addresses from the issuer's official contract register. Open, all checks passed, awaiting review.
 
 Record and evidence: [open-source-contributions/dune](open-source-contributions/dune/)
 
